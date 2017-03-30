@@ -1,11 +1,17 @@
-The following are some quick guide to installing python.
+The following are some quick guides to installing Python.
 
-# Install Python on OSX using Pyenv
+# Install Python on OSX using [Pyenv](https://github.com/yyuu/pyenv)
 
-1. Install [Homebrew](https://brew.sh/)
+1. Install or update [Homebrew](https://brew.sh/)
 
     ```
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ```
+
+    **or**
+
+    ```
+    brew update
     ```
 
 2. Install [Pyenv](https://github.com/yyuu/pyenv) to manage python versions
@@ -32,11 +38,11 @@ The following are some quick guide to installing python.
 5. Navigate to the image-orientation-detection directory and add a pyenv version file. 
 
     ```
-    echo "image-orientation-detection" >> .python-version  
+    echo "iod" > .python-version  
     ```
 
 5. Source your bash profile.
 
     ```
-    ~/.bash_profile
+    source ~/.bash_profile
     ```
