@@ -6,7 +6,7 @@
     git clone git@github.com:DetroitDataScience/image-orientation-detection.git
     ```
 
-2. The training and test data is pretty large and you probably don't need it right now.  However, it is stored in the image-orientation-detection-data git repository.
+2. The training and test data is pretty large and you probably don't need it right now.  However, it is stored in the [image-orientation-detection-data](https://github.com/DetroitDataScience/image-orientation-detection-data) git repository.
 
     ```
     git clone git@github.com:DetroitDataScience/image-orientation-detection-data.git ./image-orientation-detection/data
