@@ -28,6 +28,7 @@
     #pip install scipy
     #pip install matplotlib
     #pip install -U scikit-image
+    #pip install -U scikit-learn
     pip install -r requirements.txt
     ```
 
