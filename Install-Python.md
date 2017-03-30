@@ -8,7 +8,7 @@ The following are some quick guide to installing python.
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
 
-2. Install Pyenv(https://github.com/yyuu/pyenv) to manage python versions
+2. Install [Pyenv](https://github.com/yyuu/pyenv) to manage python versions
     
     ```
     brew install pyenv
