@@ -14,7 +14,19 @@
 
 3. Install [python v2.7.x](https://github.com/DetroitDataScience/image-orientation-detection/wiki/Install-Python), if you do not already have it.  You can run `python --version` to see if python is already installed.
 
-4. Install the project's dependancies.
+4. Install or update [Homebrew](https://brew.sh/)
+
+    ```
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ```
+
+    **or**
+
+    ```
+    brew update
+    ```
+
+5. Install the project's dependancies.
 
     ```
     brew install pkg-config
@@ -22,7 +34,7 @@
     pip install -r requirements.txt
     ```
 
-5. Run the `student.py` application
+6. Run the `student.py` application
 
     ```
     python student.py
