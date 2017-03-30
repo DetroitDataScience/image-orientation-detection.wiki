@@ -12,7 +12,7 @@
     git clone git@github.com:DetroitDataScience/image-orientation-detection-data.git ./image-orientation-detection/data
     ```
 
-3. Install [python 2.7.x](https://github.com/DetroitDataScience/image-orientation-detection/wiki/Install-Python) if you do not already have it.  You can run `python --version` to see if python is already installed.
+3. Install [python v2.7.x](https://github.com/DetroitDataScience/image-orientation-detection/wiki/Install-Python), if you do not already have it.  You can run `python --version` to see if python is already installed.
 
 4. Install the project's dependancies.
 
