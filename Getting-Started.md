@@ -14,21 +14,11 @@
 
 3. Install [python 2.7.x](https://www.python.org/downloads/) if you do not already have it.  You can run `python --version` to see if python is already installed.
 
-3. 
+4. Install the project's dependancies.
 
     ```
     brew install pkg-config
     brew install gcc
-    ```
-
-4. Install the python dependancies found in requirements.txt
-
-    ```
-    #pip install numpy
-    #pip install scipy
-    #pip install matplotlib
-    #pip install -U scikit-image
-    #pip install -U scikit-learn
     pip install -r requirements.txt
     ```
 
