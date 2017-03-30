@@ -29,6 +29,12 @@ The following are some quick guide to installing python.
     pyenv virtualenv 2.7.12 image-orientation-detection
     ```
 
+5. Navigate to the image-orientation-detection directory and add a pyenv version file. 
+
+    ```
+    echo "image-orientation-detection" >> .python-version  
+    ```
+
 5. Source your bash profile.
 
     ```
