@@ -22,7 +22,7 @@ The following are some quick guide to installing python.
     echo 'if which pyenv-virtualenv-init > /dev/null; then eval "$(pyenv virtualenv-init -)"; fi' >> ~/.bash_profile
     ```
 
-4. Navigate to the image-orientation-detection directory.  Install python 2.7.12 and a create a python virtual environment named image-orientation-detection that uses Python 2.7.12
+4. Install python 2.7.12 and a create a python virtual environment named image-orientation-detection that uses Python 2.7.12
 
     ```
     pyenv install 2.7.12
