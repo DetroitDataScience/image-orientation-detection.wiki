@@ -31,7 +31,7 @@
     ```
     brew install pkg-config
     brew install gcc
-    pip install -r requirements.txt
+    cd image-orientation-detection && pip install -r requirements.txt
     ```
 
 6. Run the `student.py` application
